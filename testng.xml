@@ -1,0 +1,11 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Contact Sales Suite" verbose="2">
+
+    <test name="Contact Form Test - Data Driven">
+        <classes>
+            <class name="OrangeHRMContactTest"/>
+        </classes>
+    </test>
+
+</suite>
